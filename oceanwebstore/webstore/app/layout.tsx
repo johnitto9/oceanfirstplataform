@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import { CartProvider as ShopifyCartProvider } from 'components/cart/cart-context';
 import { CartProvider } from 'lib/cart-context';
 import { Navbar } from 'components/layout/navbar';
-import { WelcomeToast } from 'components/welcome-toast';
 import { GeistSans } from 'geist/font/sans';
 import { getCart } from 'lib/shopify';
 import { ReactNode } from 'react';
@@ -116,7 +115,6 @@ export default async function RootLayout({
             <main>
               {children}
               <Toaster closeButton />
-              <WelcomeToast />
             </main>
           </CartProvider>
         </ShopifyCartProvider>
