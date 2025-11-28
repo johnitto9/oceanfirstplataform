@@ -6,32 +6,32 @@ import { getCart } from 'lib/shopify';
 import { ReactNode } from 'react';
 import { Toaster } from 'sonner';
 import './globals.css';
-import { baseUrl } from 'lib/utils';
 
-const { SITE_NAME } = process.env;
+// Forzamos la URL de producción para evitar líos con localhost o vercel.app
+const SITE_URL = 'https://oceangolosinas.com';
+const SITE_NAME = process.env.SITE_NAME || 'Ocean Golosinas';
 
 export const metadata = {
-  metadataBase: new URL(baseUrl),
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: SITE_NAME!,
+    default: SITE_NAME,
     template: `%s | ${SITE_NAME}`
   },
-  // --- INICIO CORRECCIÓN OPENGRAPH ---
   openGraph: {
     type: 'website',
     locale: 'es_AR',
-    url: '/',
+    url: SITE_URL,
     siteName: SITE_NAME,
     images: [
       {
-        url: '/seo/og-ocean.jpg', // Ruta a tu imagen en public/seo/
+        // Usamos la URL absoluta directa para que no haya dudas
+        url: `${SITE_URL}/seo/og-ocean.jpg`,
         width: 1200,
         height: 630,
         alt: SITE_NAME,
       }
     ]
   },
-  // --- FIN CORRECCIÓN OPENGRAPH ---
   icons: {
     icon: '/favicon.ico',
     shortcut: '/favicon.ico',
@@ -44,8 +44,15 @@ export const metadata = {
     ]
   },
   robots: {
+    index: true,
     follow: true,
-    index: true
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1
+    }
   }
 };
 
