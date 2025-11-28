@@ -12,7 +12,7 @@ import { baseUrl } from 'lib/utils';
 
 const SITE_NAME = process.env.SITE_NAME ?? 'Ocean Golosinas';
 const SITE_TAGLINE = 'Mayorista de golosinas, snacks y bebidas importadas para kioscos y retailers.';
-const OG_IMAGE = '/seo/og-ocean.jpg';
+const OG_IMAGE = `${baseUrl}/seo/og-ocean.jpg`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
