@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'es_AR',
-    url: '/',
+    url: baseUrl,
     siteName: SITE_NAME,
     title: `${SITE_NAME} — Mayorista de golosinas`,
     description: SITE_TAGLINE,

@@ -11,19 +11,31 @@ const { requireAuth, setAuthCookie, clearAuthCookie } = require('./middleware/au
 
 const app = express();
 const PORT = process.env.PORT || 4000;
-const allowedOrigins = (process.env.FRONTEND_URL || 'http://localhost:5173,http://localhost:3000,http://localhost:3001')
+
+// --- MODIFICACIÓN CORS ROBUSTA ---
+// Leemos CORS_ORIGIN (prioridad) o FRONTEND_URL. Si no hay nada, defaults locales.
+const rawOrigins = process.env.CORS_ORIGIN || process.env.FRONTEND_URL || 'http://localhost:5173,http://localhost:3000,http://localhost:3001';
+
+const allowedOrigins = rawOrigins
   .split(',')
   .map(origin => origin.trim());
 
-// Multer setup for memory storage (files -> bytea)
+// ESTO ES CLAVE: Imprimirá en los logs de Dokploy qué dominios está aceptando realmente
+console.log('🛡️ CORS Allowed Origins:', allowedOrigins);
+
 const upload = multer({ storage: multer.memoryStorage() });
 
 // Middlewares
 app.use(cors({
   origin: (origin, callback) => {
-    if (!origin || allowedOrigins.includes(origin)) {
+    // Permitir requests sin origen (como Postman o Server-to-Server)
+    if (!origin) return callback(null, true);
+    
+    if (allowedOrigins.includes(origin)) {
       return callback(null, true);
     }
+    
+    console.warn(`⛔ Bloqueado por CORS: ${origin}`); // Log para ver quién rebota
     return callback(new Error('Not allowed by CORS'));
   },
   credentials: true,
