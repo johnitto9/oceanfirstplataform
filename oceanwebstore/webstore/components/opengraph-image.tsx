@@ -1,5 +1,4 @@
 import { ImageResponse } from 'next/og';
-import LogoIcon from './icons/logo';
 import { join } from 'path';
 import { readFile } from 'fs/promises';
 
@@ -12,7 +11,7 @@ export default async function OpengraphImage(
 ): Promise<ImageResponse> {
   const { title } = {
     ...{
-      title: process.env.SITE_NAME
+      title: process.env.SITE_NAME || 'Ocean Golosinas'
     },
     ...props
   };
@@ -22,11 +21,24 @@ export default async function OpengraphImage(
 
   return new ImageResponse(
     (
-      <div tw="flex h-full w-full flex-col items-center justify-center bg-black">
-        <div tw="flex flex-none items-center justify-center border border-neutral-700 h-[160px] w-[160px] rounded-3xl">
-          <LogoIcon width="64" height="58" fill="white" />
+      <div tw="flex h-full w-full flex-col items-center justify-center" 
+           style={{
+             background: 'linear-gradient(135deg, #0099d8 0%, #00b0e6 50%, #00c8ff 100%)'
+           }}>
+        <div tw="flex flex-col items-center">
+          {/* Ocean Golosinas branding */}
+          <div tw="flex items-center mb-8">
+            <div tw="text-white text-8xl font-black tracking-tight">
+              OCEAN
+            </div>
+          </div>
+          <div tw="text-white text-5xl font-bold mb-6">
+            {title}
+          </div>
+          <div tw="text-white/90 text-3xl font-medium text-center max-w-3xl">
+            Mayorista de golosinas, snacks y bebidas importadas
+          </div>
         </div>
-        <p tw="mt-12 text-6xl font-bold text-white">{title}</p>
       </div>
     ),
     {
