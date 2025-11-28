@@ -1,0 +1,5 @@
+{
+  "name": "OPV: Ocean Payment Validator",
+  "description": "An AI-powered accounting auditor to validate payments by cross-referencing payment vouchers, bank statements, and debt reports to prevent fraud and administrative errors.",
+  "requestFramePermissions": []
+}

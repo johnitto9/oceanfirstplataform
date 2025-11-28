@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm add:*)",
+      "Bash(mkdir:*)",
+      "Bash(cmd.exe /c \"taskkill /F /IM node.exe /T 2>nul\")",
+      "Bash(pnpm install:*)",
+      "Bash(pnpm run dev)",
+      "Bash(netstat:*)",
+      "Bash(find:*)",
+      "Bash(ls:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
