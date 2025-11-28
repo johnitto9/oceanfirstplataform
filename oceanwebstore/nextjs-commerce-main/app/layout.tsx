@@ -1,7 +1,6 @@
 import { CartProvider as ShopifyCartProvider } from 'components/cart/cart-context';
 import { CartProvider } from 'lib/cart-context';
 import { Navbar } from 'components/layout/navbar';
-//import { WelcomeToast } from 'components/welcome-toast';
 import { GeistSans } from 'geist/font/sans';
 import { getCart } from 'lib/shopify';
 import { ReactNode } from 'react';
@@ -17,6 +16,22 @@ export const metadata = {
     default: SITE_NAME!,
     template: `%s | ${SITE_NAME}`
   },
+  // --- INICIO CORRECCIÓN OPENGRAPH ---
+  openGraph: {
+    type: 'website',
+    locale: 'es_AR',
+    url: '/',
+    siteName: SITE_NAME,
+    images: [
+      {
+        url: '/seo/og-ocean.jpg', // Ruta a tu imagen en public/seo/
+        width: 1200,
+        height: 630,
+        alt: SITE_NAME,
+      }
+    ]
+  },
+  // --- FIN CORRECCIÓN OPENGRAPH ---
   icons: {
     icon: '/favicon.ico',
     shortcut: '/favicon.ico',
