@@ -7,6 +7,8 @@ Sistema completo que integra:
 
 ---
 
+ALERT: API KEYS ARE DEPRECATED
+
 ## 🚀 Inicio Rápido
 
 ### Un solo comando para iniciar TODO:
