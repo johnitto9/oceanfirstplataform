@@ -87,7 +87,7 @@ function MovingCatalogCard({ product }: { product: MovingCatalogProduct }) {
   return (
     <Link href={`/producto/${product.id}`}>
       <article
-        className="flex min-w-[260px] max-w-[280px] shrink-0 flex-col items-center border border-gray-200 bg-white p-5 text-center transition hover:-translate-y-1 hover:border-[#0099d8]"
+        className="flex min-w-[260px] max-w-[280px] shrink-0 flex-col items-center border border-gray-200 bg-white p-5 text-center transition hover:-translate-y-1 hover:border-[#ec0a8e]"
         onMouseEnter={() => setIsCardHovered(true)}
         onMouseLeave={() => setIsCardHovered(false)}
       >
@@ -100,9 +100,9 @@ function MovingCatalogCard({ product }: { product: MovingCatalogProduct }) {
             className="h-auto w-full object-contain"
           />
         </div>
-        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#00b8e6]">Caja mayorista</p>
+        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#7a20c0]">Caja mayorista</p>
         <h3 className="mt-2 line-clamp-2 text-sm font-bold text-gray-900">{product.title}</h3>
-        <p className="mt-3 text-2xl font-black text-[#0099d8]">{product.price}</p>
+        <p className="mt-3 text-2xl font-black text-[#ec0a8e]">{product.price}</p>
         <span className="mt-1 text-[11px] uppercase tracking-wide text-gray-400">Entrega express 48hs</span>
 
         <motion.div
@@ -128,7 +128,7 @@ function MovingCatalogCard({ product }: { product: MovingCatalogProduct }) {
           </div>
           <button
             onClick={handleAddToCart}
-            className="w-full bg-[#0099d8] py-3 text-sm font-bold text-white transition hover:bg-[#0088c7]"
+            className="w-full bg-[#ec0a8e] py-3 text-sm font-bold text-white transition hover:bg-[#c00a76]"
           >
             Agregar al Carrito
           </button>
@@ -161,7 +161,7 @@ function MovingCatalogCard({ product }: { product: MovingCatalogProduct }) {
           </div>
           <button
             onClick={handleAddToCart}
-            className="rounded-full bg-[#0099d8] px-3 py-1.5 text-[10px] font-semibold text-white shadow"
+            className="rounded-full bg-[#ec0a8e] px-3 py-1.5 text-[10px] font-semibold text-white shadow"
           >
             Añadir
           </button>

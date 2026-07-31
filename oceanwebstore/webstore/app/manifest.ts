@@ -2,13 +2,13 @@ import { MetadataRoute } from 'next';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'Ocean Golosinas — Mayorista de importados',
-    short_name: 'Ocean Golosinas',
+    name: 'Delify — Mayorista de importados',
+    short_name: 'Delify',
     description: 'Mayorista de golosinas, snacks y bebidas importadas para kioscos y retailers.',
     start_url: '/',
     display: 'standalone',
     background_color: '#ffffff',
-    theme_color: '#0099d8',
+    theme_color: '#ec0a8e',
     orientation: 'portrait-primary',
     icons: [
       {

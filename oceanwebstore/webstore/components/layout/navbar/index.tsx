@@ -1,6 +1,5 @@
 import CartModal from 'components/cart/modal';
 import MiniHeader from './mini-header';
-import LogoSquare from 'components/logo-square';
 import { getMenu } from 'lib/shopify';
 import { Menu } from 'lib/shopify/types';
 import Image from 'next/image';
@@ -25,28 +24,27 @@ export async function Navbar() {
   const navigation = menu.length ? menu : fallbackMenu;
 
   return (
-    <header className="relative w-full bg-[#0099d8] shadow-md">
+    <header className="relative w-full bg-[#ec0a8e] shadow-md">
       <MiniHeader />
-      <div className="bg-[#0099d8] py-3">
+      <div className="bg-[#ec0a8e] py-3">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4">
-          <Link href="/" prefetch={true} className="flex shrink-0 items-center gap-2">
-            <LogoSquare />
-            <div className="hidden md:block">
-              <Image
-                src="/ocean/wordmark.png"
-                width={100}
-                height={18}
-                alt={`${SITE_NAME} logo`}
-                className="h-5 w-auto"
-                style={{ width: 'auto', height: 'auto' }}
-              />
-            </div>
+          <Link href="/" prefetch={true} className="flex shrink-0 items-center">
+            <Image
+              src="/ocean/wordmark-white.png"
+              width={130}
+              height={55}
+              alt={`${SITE_NAME} logo`}
+              className="h-8 w-auto md:h-9"
+              priority
+            />
           </Link>
 
-          <div className="hidden flex-1 md:block">
-            <Suspense fallback={<SearchSkeleton />}>
-              <Search />
-            </Suspense>
+          <div className="hidden flex-1 justify-center md:flex">
+            <div className="w-full max-w-xl">
+              <Suspense fallback={<SearchSkeleton />}>
+                <Search />
+              </Suspense>
+            </div>
           </div>
 
           <div className="hidden items-center gap-4 text-xs text-white md:flex">
@@ -81,7 +79,7 @@ export async function Navbar() {
               key={item.title}
               href={item.path}
               prefetch={true}
-              className="text-sm font-medium text-gray-700 transition hover:text-[#0099d8]"
+              className="text-sm font-medium text-gray-700 transition hover:text-[#ec0a8e]"
             >
               {item.title}
             </Link>

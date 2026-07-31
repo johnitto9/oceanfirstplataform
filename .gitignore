@@ -1,10 +1,18 @@
-node_modules/ 
-.env 
-.cache 
-dist/ 
-.next/ 
-out/ 
-.DS_Store 
-*.log 
-.pnpm-store 
-uploads/ 
+node_modules/
+.env
+.env.local
+.env.*.local
+.cache
+dist/
+.next/
+out/
+.DS_Store
+*.log
+.pnpm-store
+uploads/
+
+# Secrets: nunca commitear valores reales.
+# Se versionan solo los templates *.example y el README.
+secrets/*
+!secrets/README.md
+!secrets/*.example

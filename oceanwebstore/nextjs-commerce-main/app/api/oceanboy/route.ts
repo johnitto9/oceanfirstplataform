@@ -44,8 +44,8 @@ export async function POST(req: Request) {
       headers: {
         'Content-Type': 'application/json',
         Authorization: `Bearer ${apiKey}`,
-        'HTTP-Referer': process.env.NEXT_PUBLIC_SITE_URL ?? 'https://ocean-golosinas.dev',
-        'X-Title': process.env.SITE_NAME ?? 'Ocean Golosinas'
+        'HTTP-Referer': process.env.NEXT_PUBLIC_SITE_URL ?? 'https://delify.com.ar',
+        'X-Title': process.env.SITE_NAME ?? 'Delify'
       },
       body: JSON.stringify(payload)
     });

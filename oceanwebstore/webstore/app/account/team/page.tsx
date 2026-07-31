@@ -35,7 +35,7 @@ function ModuleCard({ title, description, icon, href, isActive, comingSoon }: Mo
         <div
           className={`mb-4 flex h-14 w-14 items-center justify-center rounded-xl ${
             isActive
-              ? 'bg-[#0099d8]/10 text-[#0099d8]'
+              ? 'bg-[#ec0a8e]/10 text-[#ec0a8e]'
               : 'bg-neutral-200 text-neutral-400 dark:bg-neutral-700'
           } transition group-hover:scale-110`}
         >
@@ -46,7 +46,7 @@ function ModuleCard({ title, description, icon, href, isActive, comingSoon }: Mo
         <p className="text-sm text-neutral-600 dark:text-neutral-400">{description}</p>
 
         {isActive && (
-          <div className="mt-4 flex items-center gap-2 text-sm font-medium text-[#0099d8]">
+          <div className="mt-4 flex items-center gap-2 text-sm font-medium text-[#ec0a8e]">
             Acceder
             <svg className="h-4 w-4 transition group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
@@ -56,7 +56,7 @@ function ModuleCard({ title, description, icon, href, isActive, comingSoon }: Mo
 
         {comingSoon && (
           <div className="mt-4">
-            <span className="inline-block rounded-full bg-amber-100 px-3 py-1 text-xs font-semibold text-amber-700 dark:bg-amber-900/30 dark:text-amber-400">
+            <span className="inline-block rounded-full bg-pink-100 px-3 py-1 text-xs font-semibold text-pink-700 dark:bg-pink-900/30 dark:text-pink-300">
               Próximamente
             </span>
           </div>
@@ -87,7 +87,7 @@ export default function TeamDashboardPage() {
     return (
       <div className="flex min-h-screen items-center justify-center bg-neutral-50 dark:bg-neutral-900">
         <div className="text-center">
-          <div className="inline-block h-8 w-8 animate-spin rounded-full border-4 border-solid border-[#0099d8] border-r-transparent"></div>
+          <div className="inline-block h-8 w-8 animate-spin rounded-full border-4 border-solid border-[#ec0a8e] border-r-transparent"></div>
           <p className="mt-4 text-neutral-600 dark:text-neutral-400">Verificando sesión...</p>
         </div>
       </div>
@@ -105,8 +105,8 @@ export default function TeamDashboardPage() {
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-4">
-              <Link href="/" className="text-2xl font-bold text-[#0099d8]">
-                Ocean
+              <Link href="/" className="text-2xl font-bold text-[#ec0a8e]">
+                Delify
               </Link>
               <span className="text-neutral-400">|</span>
               <h1 className="text-lg font-semibold text-neutral-900 dark:text-white">
@@ -145,7 +145,7 @@ export default function TeamDashboardPage() {
           {/* OPV - ACTIVO */}
           <ModuleCard
             title="OPV"
-            description="Ocean Payment Validator - Validación de pagos y gestión de transacciones"
+            description="Delify Payment Validator - Validación de pagos y gestión de transacciones"
             icon={
               <svg className="h-7 w-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path
@@ -263,10 +263,10 @@ export default function TeamDashboardPage() {
         </div>
 
         {/* Info Box */}
-        <div className="mt-8 rounded-2xl bg-[#0099d8]/5 p-6 dark:bg-[#0099d8]/10">
+        <div className="mt-8 rounded-2xl bg-[#ec0a8e]/5 p-6 dark:bg-[#ec0a8e]/10">
           <div className="flex items-start gap-4">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#0099d8]/10">
-              <svg className="h-6 w-6 text-[#0099d8]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#ec0a8e]/10">
+              <svg className="h-6 w-6 text-[#ec0a8e]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path
                   strokeLinecap="round"
                   strokeLinejoin="round"

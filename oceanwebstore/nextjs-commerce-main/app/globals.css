@@ -5,10 +5,12 @@
 
 @layer base {
   :root {
-    --ocean-blue: #0071ce;
-    --ocean-cyan: #00aee6;
-    --ocean-yellow: #f5b700;
-    --ocean-cream: #f8fbff;
+    /* Delify brand palette — rosa chillón primario, morado secundario */
+    --delify-pink: #ec0a8e;
+    --delify-pink-light: #ff3dae;
+    --delify-purple: #7a20c0;
+    --delify-purple-dark: #5b1690;
+    --delify-cream: #fff5fb;
   }
 
   *,
@@ -26,8 +28,8 @@
 
   body {
     font-family: 'Geist Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-    background-color: var(--ocean-cream);
-    color: #04264b;
+    background-color: var(--delify-cream);
+    color: #2a0a3f;
     overflow-x: hidden;
   }
 
@@ -49,18 +51,18 @@
 a,
 input,
 button {
-  @apply focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-blue-300 focus-visible:ring-offset-2 focus-visible:ring-offset-white;
+  @apply focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-pink-300 focus-visible:ring-offset-2 focus-visible:ring-offset-white;
 }
 
-.ocean-hero-bg {
-  background: linear-gradient(135deg, #0071ce 0%, #00aee6 50%, #57d0ff 100%);
+.delify-hero-bg {
+  background: linear-gradient(135deg, #ec0a8e 0%, #c81e9a 50%, #7a20c0 100%);
 }
 
-.ocean-pill {
-  @apply rounded-full bg-white/90 px-4 py-1 text-xs font-semibold text-blue-700 shadow-sm;
+.delify-pill {
+  @apply rounded-full bg-white/90 px-4 py-1 text-xs font-semibold text-purple-700 shadow-sm;
 }
 
-@keyframes oceanFloat {
+@keyframes delifyFloat {
   0% {
     transform: translateY(0px);
   }
@@ -72,8 +74,8 @@ button {
   }
 }
 
-.animate-ocean-float {
-  animation: oceanFloat 4s ease-in-out infinite;
+.animate-delify-float {
+  animation: delifyFloat 4s ease-in-out infinite;
 }
 
 .animate-carousel {

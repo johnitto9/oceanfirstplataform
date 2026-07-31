@@ -85,7 +85,7 @@ export const Home: React.FC = () => {
         <main className="container mx-auto px-4 py-8 md:py-12">
             <header className="text-center mb-10">
                 <h1 className="text-4xl font-extrabold text-ocean-deep dark:text-ocean-light">
-                    Ocean Payment Validator
+                    Delify Payment Validator
                 </h1>
                 <p className="mt-3 text-lg text-gray-600 dark:text-gray-400">
                     Sube los archivos para conciliar y validar pagos.

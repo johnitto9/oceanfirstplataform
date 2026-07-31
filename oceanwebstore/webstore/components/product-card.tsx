@@ -23,14 +23,14 @@ const variantStyles = {
     imageWrapper: 'aspect-square overflow-hidden bg-gray-50 p-6',
     content: 'space-y-3 border-t border-gray-100 p-5',
     title: 'line-clamp-2 min-h-[40px] text-sm font-bold text-gray-900',
-    price: 'text-3xl font-black text-[#0099d8]'
+    price: 'text-3xl font-black text-[#ec0a8e]'
   },
   compact: {
     container: 'border border-gray-200 bg-white',
     imageWrapper: 'aspect-square overflow-hidden bg-gray-50 p-4',
     content: 'space-y-2 border-t border-gray-100 p-3',
     title: 'line-clamp-2 min-h-[32px] text-xs font-bold text-gray-900',
-    price: 'text-xl font-black text-[#0099d8]'
+    price: 'text-xl font-black text-[#ec0a8e]'
   }
 } as const;
 
@@ -67,12 +67,12 @@ export default function ProductCard({
   return (
     <Link href={`/producto/${id}`}>
       <article
-        className={`group relative overflow-hidden transition hover:border-[#0099d8] ${variantStyles[variant].container}`}
+        className={`group relative overflow-hidden transition hover:border-[#ec0a8e] ${variantStyles[variant].container}`}
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
       >
         {badge && (
-          <div className="absolute right-4 top-4 z-10 rounded-full bg-[#f5b700] px-4 py-2 text-xs font-black uppercase text-white shadow-xl">
+          <div className="absolute right-4 top-4 z-10 rounded-full bg-[#ec0a8e] px-4 py-2 text-xs font-black uppercase text-white shadow-xl">
             {badge}
           </div>
         )}
@@ -115,7 +115,7 @@ export default function ProductCard({
 
           <button
             onClick={handleAddToCart}
-            className="hidden w-full bg-[#0099d8] py-3 text-sm font-bold text-white transition hover:bg-[#0088c7] md:block"
+            className="hidden w-full bg-[#ec0a8e] py-3 text-sm font-bold text-white transition hover:bg-[#c00a76] md:block"
           >
             {buttonLabel}
           </button>
@@ -162,7 +162,7 @@ export default function ProductCard({
           </div>
           <button
             onClick={handleAddToCart}
-            className={`rounded-full bg-[#0099d8] text-white shadow ${
+            className={`rounded-full bg-[#ec0a8e] text-white shadow ${
               isCompactVariant
                 ? 'px-2 py-1 text-[8.5px] font-semibold'
                 : 'px-4 py-2 text-[11px] font-semibold uppercase tracking-wide'

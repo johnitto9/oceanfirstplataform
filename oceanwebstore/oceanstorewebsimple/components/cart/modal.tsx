@@ -117,7 +117,7 @@ export default function CartModal() {
                             </Link>
                           </div>
                           <div className="flex h-16 flex-col justify-between">
-                            <p className="text-right text-sm font-bold text-[#0099d8]">
+                            <p className="text-right text-sm font-bold text-[#ec0a8e]">
                               {item.price}
                             </p>
                             <div className="ml-auto flex h-9 flex-row items-center rounded-full border border-neutral-200 dark:border-neutral-700">
@@ -151,7 +151,7 @@ export default function CartModal() {
                     </div>
                     <div className="mb-3 flex items-center justify-between border-b border-neutral-200 pb-1 pt-1 dark:border-neutral-700">
                       <p>Total</p>
-                      <p className="text-right text-base font-black text-[#0099d8]">
+                      <p className="text-right text-base font-black text-[#ec0a8e]">
                         ${totalPrice.toFixed(2)}
                       </p>
                     </div>
@@ -161,7 +161,7 @@ export default function CartModal() {
                       closeCart();
                       router.push('/checkout');
                     }}
-                    className="block w-full rounded-full bg-[#0099d8] p-3 text-center text-sm font-medium text-white opacity-90 hover:opacity-100"
+                    className="block w-full rounded-full bg-[#ec0a8e] p-3 text-center text-sm font-medium text-white opacity-90 hover:opacity-100"
                   >
                     Continuar con el Pago
                   </button>

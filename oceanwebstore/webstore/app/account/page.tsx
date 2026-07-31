@@ -26,7 +26,7 @@ export default function AccountPage() {
     return (
       <div className="min-h-screen bg-gradient-to-br from-neutral-50 to-neutral-100 dark:from-neutral-900 dark:to-neutral-800 flex items-center justify-center">
         <div className="text-center">
-          <div className="inline-block h-8 w-8 animate-spin rounded-full border-4 border-solid border-[#0099d8] border-r-transparent align-[-0.125em] motion-reduce:animate-[spin_1.5s_linear_infinite]"></div>
+          <div className="inline-block h-8 w-8 animate-spin rounded-full border-4 border-solid border-[#ec0a8e] border-r-transparent align-[-0.125em] motion-reduce:animate-[spin_1.5s_linear_infinite]"></div>
           <p className="mt-4 text-neutral-600 dark:text-neutral-400">Verificando sesión...</p>
         </div>
       </div>
@@ -55,9 +55,9 @@ export default function AccountPage() {
           <div className="w-full max-w-md">
             <div className="rounded-2xl bg-white p-8 shadow-2xl dark:bg-neutral-800">
               <div className="mb-6 text-center">
-                <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-[#0099d8]/10">
+                <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-[#ec0a8e]/10">
                   <svg
-                    className="h-8 w-8 text-[#0099d8]"
+                    className="h-8 w-8 text-[#ec0a8e]"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -98,8 +98,8 @@ export default function AccountPage() {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     required
-                    className="w-full rounded-lg border border-neutral-300 bg-white px-4 py-2.5 text-neutral-900 transition focus:border-[#0099d8] focus:outline-none focus:ring-2 focus:ring-[#0099d8]/20 dark:border-neutral-600 dark:bg-neutral-700 dark:text-white"
-                    placeholder="admin@ocean.com"
+                    className="w-full rounded-lg border border-neutral-300 bg-white px-4 py-2.5 text-neutral-900 transition focus:border-[#ec0a8e] focus:outline-none focus:ring-2 focus:ring-[#ec0a8e]/20 dark:border-neutral-600 dark:bg-neutral-700 dark:text-white"
+                    placeholder="admin@delify.com.ar"
                   />
                 </div>
 
@@ -116,7 +116,7 @@ export default function AccountPage() {
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
                     required
-                    className="w-full rounded-lg border border-neutral-300 bg-white px-4 py-2.5 text-neutral-900 transition focus:border-[#0099d8] focus:outline-none focus:ring-2 focus:ring-[#0099d8]/20 dark:border-neutral-600 dark:bg-neutral-700 dark:text-white"
+                    className="w-full rounded-lg border border-neutral-300 bg-white px-4 py-2.5 text-neutral-900 transition focus:border-[#ec0a8e] focus:outline-none focus:ring-2 focus:ring-[#ec0a8e]/20 dark:border-neutral-600 dark:bg-neutral-700 dark:text-white"
                     placeholder="••••••••"
                   />
                 </div>
@@ -124,7 +124,7 @@ export default function AccountPage() {
                 <button
                   type="submit"
                   disabled={isLoading}
-                  className="w-full rounded-lg bg-[#0099d8] px-4 py-3 font-semibold text-white transition hover:bg-[#0088c7] focus:outline-none focus:ring-2 focus:ring-[#0099d8] focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 cursor-pointer"
+                  className="w-full rounded-lg bg-[#ec0a8e] px-4 py-3 font-semibold text-white transition hover:bg-[#c00a76] focus:outline-none focus:ring-2 focus:ring-[#ec0a8e] focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 cursor-pointer"
                 >
                   {isLoading ? 'Ingresando...' : 'Ingresar'}
                 </button>
@@ -197,12 +197,12 @@ export default function AccountPage() {
 
             {/* Opción Equipo - OPV */}
             <div className="group relative overflow-hidden rounded-2xl bg-white p-8 shadow-lg transition hover:shadow-2xl dark:bg-neutral-800">
-              <div className="absolute right-0 top-0 h-32 w-32 translate-x-8 -translate-y-8 rounded-full bg-[#0099d8]/10 blur-3xl" />
+              <div className="absolute right-0 top-0 h-32 w-32 translate-x-8 -translate-y-8 rounded-full bg-[#ec0a8e]/10 blur-3xl" />
 
               <div className="relative">
-                <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-[#0099d8]/10">
+                <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-[#ec0a8e]/10">
                   <svg
-                    className="h-8 w-8 text-[#0099d8]"
+                    className="h-8 w-8 text-[#ec0a8e]"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -225,7 +225,7 @@ export default function AccountPage() {
 
                 <button
                   onClick={() => setShowTeamLogin(true)}
-                  className="w-full rounded-lg bg-[#0099d8] px-6 py-3 font-semibold text-white transition hover:bg-[#0088c7] focus:outline-none focus:ring-2 focus:ring-[#0099d8] focus:ring-offset-2 cursor-pointer"
+                  className="w-full rounded-lg bg-[#ec0a8e] px-6 py-3 font-semibold text-white transition hover:bg-[#c00a76] focus:outline-none focus:ring-2 focus:ring-[#ec0a8e] focus:ring-offset-2 cursor-pointer"
                 >
                   Ingresar al Sistema
                 </button>
@@ -240,7 +240,7 @@ export default function AccountPage() {
           <div className="mt-8 text-center">
             <Link
               href="/"
-              className="text-sm text-neutral-600 hover:text-[#0099d8] dark:text-neutral-400"
+              className="text-sm text-neutral-600 hover:text-[#ec0a8e] dark:text-neutral-400"
             >
               ← Volver al inicio
             </Link>

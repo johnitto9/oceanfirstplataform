@@ -25,9 +25,9 @@ export async function Navbar() {
   const navigation = menu.length ? menu : fallbackMenu;
 
   return (
-    <header className="relative w-full bg-[#0099d8] shadow-md">
+    <header className="relative w-full bg-[#ec0a8e] shadow-md">
       <MiniHeader />
-      <div className="bg-[#0099d8] py-3">
+      <div className="bg-[#ec0a8e] py-3">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4">
           <Link href="/" prefetch={true} className="flex shrink-0 items-center gap-2">
             <LogoSquare />
@@ -81,7 +81,7 @@ export async function Navbar() {
               key={item.title}
               href={item.path}
               prefetch={true}
-              className="text-sm font-medium text-gray-700 transition hover:text-[#0099d8]"
+              className="text-sm font-medium text-gray-700 transition hover:text-[#ec0a8e]"
             >
               {item.title}
             </Link>

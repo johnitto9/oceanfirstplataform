@@ -269,7 +269,7 @@ const dummyCollections: Collection[] = [
   {
     handle: 'all',
     title: 'Todos los productos',
-    description: 'Catálogo completo Ocean Golosinas',
+    description: 'Catálogo completo Delify',
     seo: { title: 'Catálogo completo', description: 'Todos los productos mayoristas' },
     path: '/search',
     updatedAt: new Date().toISOString()
@@ -278,7 +278,7 @@ const dummyCollections: Collection[] = [
     handle: 'cyberweek',
     title: 'Cyberweek Neon Edition',
     description: 'Ediciones limitadas inspiradas en cultura pop, energéticas y sabores futuristas.',
-    seo: { title: 'Cyberweek Ocean', description: 'Bebidas neon y snacks futuristas' },
+    seo: { title: 'Cyberweek Delify', description: 'Bebidas neon y snacks futuristas' },
     path: '/search/cyberweek',
     updatedAt: new Date().toISOString()
   }

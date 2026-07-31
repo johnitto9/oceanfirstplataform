@@ -8,8 +8,8 @@ import { Toaster } from 'sonner';
 import './globals.css';
 
 // Forzamos la URL de producción para evitar líos con localhost o vercel.app
-const SITE_URL = 'https://oceangolosinas.com';
-const SITE_NAME = process.env.SITE_NAME || 'Ocean Golosinas';
+const SITE_URL = 'https://delify.com.ar';
+const SITE_NAME = process.env.SITE_NAME || 'Delify';
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
@@ -25,7 +25,7 @@ export const metadata = {
     images: [
       {
         // Usamos la URL absoluta directa para que no haya dudas
-        url: `${SITE_URL}/seo/og-ocean.jpg`,
+        url: `${SITE_URL}/seo/og-delify.jpg`,
         width: 1200,
         height: 630,
         alt: SITE_NAME,
@@ -66,7 +66,7 @@ export default async function RootLayout({
 
   return (
     <html lang="en" className={GeistSans.variable}>
-      <body className="bg-neutral-50 text-black selection:bg-teal-300 dark:bg-neutral-900 dark:text-white dark:selection:bg-pink-500 dark:selection:text-white">
+      <body className="bg-neutral-50 text-black selection:bg-pink-300 dark:bg-neutral-900 dark:text-white dark:selection:bg-pink-500 dark:selection:text-white">
         <ShopifyCartProvider cartPromise={cart}>
           <CartProvider>
             <Navbar />

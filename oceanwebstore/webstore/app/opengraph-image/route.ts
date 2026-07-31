@@ -3,7 +3,7 @@ import { join } from 'path';
 import { readFileSync } from 'fs';
 
 export async function GET() {
-  const filePath = join(process.cwd(), 'public', 'seo', 'og-ocean.jpg');
+  const filePath = join(process.cwd(), 'public', 'seo', 'og-delify.jpg');
   const file = new Uint8Array(readFileSync(filePath));
 
   return new NextResponse(file, {

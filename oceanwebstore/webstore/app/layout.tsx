@@ -9,9 +9,9 @@ import { Toaster } from 'sonner';
 import './globals.css';
 import { baseUrl } from 'lib/utils';
 
-const SITE_NAME = process.env.SITE_NAME ?? 'Ocean Golosinas';
+const SITE_NAME = process.env.SITE_NAME ?? 'Delify';
 const SITE_TAGLINE = 'Mayorista de golosinas, snacks y bebidas importadas para kioscos y retailers.';
-const OG_IMAGE = `${baseUrl}/seo/og-ocean.jpg`;
+const OG_IMAGE = `${baseUrl}/seo/og-delify.jpg`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
@@ -19,9 +19,9 @@ export const metadata: Metadata = {
     default: SITE_NAME,
     template: `%s | ${SITE_NAME}`
   },
-  description: `Ocean Golosinas — ${SITE_TAGLINE}`,
+  description: `Delify — ${SITE_TAGLINE}`,
   keywords: [
-    'Ocean Golosinas',
+    'Delify',
     'mayorista de golosinas',
     'snacks importados',
     'bebidas importadas',
@@ -32,9 +32,9 @@ export const metadata: Metadata = {
     'Feastables',
     'Lay\'s importadas'
   ],
-  authors: [{ name: 'Ocean Golosinas', url: baseUrl }],
-  creator: 'Ocean Golosinas',
-  publisher: 'Ocean Golosinas',
+  authors: [{ name: 'Delify', url: baseUrl }],
+  creator: 'Delify',
+  publisher: 'Delify',
   alternates: {
     canonical: '/'
   },
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
         url: OG_IMAGE,
         width: 1200,
         height: 630,
-        alt: 'Hero Ocean Golosinas con catálogo mayorista'
+        alt: 'Hero Delify con catálogo mayorista'
       }
     ]
   },
@@ -108,7 +108,7 @@ export default async function RootLayout({
 
   return (
     <html lang="en" className={GeistSans.variable}>
-      <body className="bg-neutral-50 text-black selection:bg-teal-300 dark:bg-neutral-900 dark:text-white dark:selection:bg-pink-500 dark:selection:text-white">
+      <body className="bg-neutral-50 text-black selection:bg-pink-300 dark:bg-neutral-900 dark:text-white dark:selection:bg-pink-500 dark:selection:text-white">
         <ShopifyCartProvider cartPromise={cart}>
           <CartProvider>
             <Navbar />

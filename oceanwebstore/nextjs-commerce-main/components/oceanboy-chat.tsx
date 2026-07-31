@@ -117,7 +117,7 @@ export default function OceanBoyChat() {
                 <Image src="/ocean/logo-icon.png" alt="OceanBoy" fill sizes="36px" className="object-contain" />
               </div>
               <div>
-                <p className="text-xs font-semibold uppercase text-[#0099d8]">OceanBoy</p>
+                <p className="text-xs font-semibold uppercase text-[#ec0a8e]">OceanBoy</p>
                 <p className="text-[11px] text-gray-500">Asistente mayorista</p>
               </div>
             </div>
@@ -133,7 +133,7 @@ export default function OceanBoyChat() {
                 className={`rounded-2xl px-3 py-2 ${
                   message.role === 'assistant'
                     ? 'bg-[#e1f4fb] text-gray-800'
-                    : 'ml-auto bg-[#0099d8] text-white'
+                    : 'ml-auto bg-[#ec0a8e] text-white'
                 }`}
               >
                 {message.content}
@@ -149,7 +149,7 @@ export default function OceanBoyChat() {
                 key={reply}
                 type="button"
                 onClick={() => handleQuickReply(reply)}
-                className="rounded-full border border-[#0099d8]/40 px-3 py-1 text-xs text-[#0099d8] transition hover:border-[#0099d8] hover:bg-[#0099d8]/5"
+                className="rounded-full border border-[#ec0a8e]/40 px-3 py-1 text-xs text-[#ec0a8e] transition hover:border-[#ec0a8e] hover:bg-[#ec0a8e]/5"
               >
                 {reply}
               </button>
@@ -161,13 +161,13 @@ export default function OceanBoyChat() {
               aria-label="Tu mensaje"
               value={input}
               onChange={(event) => setInput(event.target.value)}
-              className="flex-1 rounded-full border border-gray-200 px-3 py-2 text-sm focus:border-[#0099d8] focus:outline-none"
+              className="flex-1 rounded-full border border-gray-200 px-3 py-2 text-sm focus:border-[#ec0a8e] focus:outline-none"
               placeholder="Preguntá por stock, envíos..."
             />
             <button
               type="submit"
               disabled={!canSend}
-              className={`rounded-full bg-[#0099d8] px-3 py-2 text-xs font-semibold uppercase text-white transition ${
+              className={`rounded-full bg-[#ec0a8e] px-3 py-2 text-xs font-semibold uppercase text-white transition ${
                 canSend ? 'hover:bg-[#007fb7]' : 'opacity-60'
               }`}
             >

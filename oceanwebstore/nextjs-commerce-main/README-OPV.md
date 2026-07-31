@@ -1,12 +1,12 @@
-# Ocean WebStore + OPV Integration
+# Delify WebStore + OPV Integration
 
-Sistema unificado que combina el frontend moderno de Ocean WebStore con el sistema de validación de pagos OPV (Ocean Payment Validator).
+Sistema unificado que combina el frontend moderno de Delify WebStore con el sistema de validación de pagos OPV (Delify Payment Validator).
 
 ## 🏗️ Arquitectura
 
 ### Proyectos Integrados
 
-1. **Ocean WebStore** (`/oceanwebstore/nextjs-commerce-main/`)
+1. **Delify WebStore** (`/oceanwebstore/nextjs-commerce-main/`)
    - Next.js 15.3.0 con Turbopack
    - React 19
    - Tailwind CSS 4.0
@@ -18,7 +18,7 @@ Sistema unificado que combina el frontend moderno de Ocean WebStore con el siste
    - JWT Authentication
    - API REST para gestión de sesiones y archivos
 
-3. **OPV Integrado** (dentro de Ocean WebStore)
+3. **OPV Integrado** (dentro de Delify WebStore)
    - Sistema OPV accesible desde `/account/team/opv`
    - Usa Gemini 2.5 Pro para validación de pagos
    - Interfaz moderna con branding Ocean
@@ -37,7 +37,7 @@ start_oceanplatform.bat
 Este script:
 - ✅ Instala todas las dependencias necesarias
 - ✅ Inicia el backend OPV (puerto 4000)
-- ✅ Inicia el frontend Ocean WebStore (puerto 3000)
+- ✅ Inicia el frontend Delify WebStore (puerto 3000)
 - ✅ Crea usuarios administradores automáticamente
 - ✅ Muestra todas las rutas e instrucciones importantes
 
@@ -47,7 +47,7 @@ Este script:
 
 ### Paso 1: Configurar Variables de Entorno
 
-#### Ocean WebStore
+#### Delify WebStore
 Crear/editar `.env.local` en `/oceanwebstore/nextjs-commerce-main/`:
 
 ```env
@@ -87,7 +87,7 @@ cd backend && pnpm install && pnpm run dev
 
 El backend estará en `http://localhost:4000`
 
-### Paso 3: Iniciar Ocean WebStore
+### Paso 3: Iniciar Delify WebStore
 
 ```bash
 cd /mnt/c/Users/jamor/Downloads/oceanfirstplataform/oceanwebstore/nextjs-commerce-main
@@ -127,7 +127,7 @@ Al ingresar como equipo, verás un dashboard con módulos:
 - 🔒 **Inventario** (En desarrollo)
 - 🔒 **Reportes** (En desarrollo)
 
-### Usar OPV (Ocean Payment Validator)
+### Usar OPV (Delify Payment Validator)
 
 1. **Acceder a OPV**
    - Click en el panel "OPV" del dashboard

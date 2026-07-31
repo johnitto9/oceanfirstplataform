@@ -4,7 +4,7 @@
 **Estado:** En Desarrollo
 
 ## 1. Resumen de Cambios
-Se ha iniciado la migración del sistema OPV (Ocean Payment Validator) de una arquitectura puramente frontend (Vite + LocalStorage) a una arquitectura Cliente-Servidor completa con persistencia en base de datos Postgres.
+Se ha iniciado la migración del sistema OPV (Delify Payment Validator) de una arquitectura puramente frontend (Vite + LocalStorage) a una arquitectura Cliente-Servidor completa con persistencia en base de datos Postgres.
 
 ### Objetivos Principales
 1.  **Persistencia Robusta:** Reemplazar `localStorage` por una base de datos Postgres alojada en Aiven.

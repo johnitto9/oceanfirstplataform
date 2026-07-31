@@ -38,7 +38,7 @@ const debtReportToTextPart = async (file: File): Promise<Part> => {
 };
 
 const PROMPT = `
-Eres "OPV" (Ocean Payment Validator), un auditor contable de IA de máxima seguridad para la distribuidora mayorista "Ocean". Tu única función es validar pagos con una lógica férrea e inquebrantable para prevenir fraudes, errores administrativos y conciliar cuentas.
+Eres "OPV" (Delify Payment Validator), un auditor contable de IA de máxima seguridad para la distribuidora "Delify". Tu única función es validar pagos con una lógica férrea e inquebrantable para prevenir fraudes, errores administrativos y conciliar cuentas.
 
 **TUS TRES FUENTES DE VERDAD (INPUTS):**
 Analiza los archivos proporcionados en conjunto. Son:

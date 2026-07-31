@@ -66,7 +66,7 @@ const brandLogos: { name: string; src: string; widthClass?: string }[] = [
 
 const testimonials = [
   {
-    quote: '" Comenzando El Sol Supermercado a incluir los productos de Ocean, hemos mejorado nuestros márgenes de ganancia."',
+    quote: '" Comenzando El Sol Supermercado a incluir los productos de Delify, hemos mejorado nuestros márgenes de ganancia."',
     author: 'Kiosco La Esquina',
     logo: '/ocean/logo-icon.png'
   },
@@ -96,7 +96,7 @@ const categories = [
 ] as const;
 
 export const metadata = {
-  description: 'Ocean Golosinas: tu proveedor mayorista de golosinas, snacks y bebidas.',
+  description: 'Delify: tu proveedor mayorista de golosinas, snacks y bebidas.',
   openGraph: {
     type: 'website'
   }
@@ -106,7 +106,7 @@ export default function HomePage() {
   return (
     <>
       {/* Hero Banner */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-[#0099d8] via-[#00b0e6] to-[#00c8ff] py-16">
+      <section className="relative overflow-hidden bg-gradient-to-br from-[#ec0a8e] via-[#c81e9a] to-[#7a20c0] py-16">
         <div className="relative mx-auto flex max-w-7xl flex-col-reverse items-center gap-10 px-4 text-center md:flex-row md:items-center md:gap-16 md:text-left">
           <div className="space-y-6 text-white md:flex-1">
             <div className="inline-block rounded-full bg-white/20 px-4 py-2 text-xs font-semibold backdrop-blur-sm md:text-sm">
@@ -121,7 +121,7 @@ export default function HomePage() {
             <div className="flex flex-col gap-3 sm:flex-row sm:justify-center md:justify-start">
               <Link
                 href="#productos"
-                className="inline-block rounded-xl bg-white px-6 py-3 text-base font-bold text-[#0099d8] shadow-2xl transition hover:scale-105 hover:shadow-white/20 md:px-8 md:py-4 md:text-lg"
+                className="inline-block rounded-xl bg-white px-6 py-3 text-base font-bold text-[#ec0a8e] shadow-2xl transition hover:scale-105 hover:shadow-white/20 md:px-8 md:py-4 md:text-lg"
               >
                 Ver Productos
               </Link>
@@ -141,10 +141,10 @@ export default function HomePage() {
           <div className="flex w-full justify-center md:flex-1">
             <Image
               src="/ocean/banner-products.png"
-              alt="Ocean Golosinas"
+              alt="Delify"
               width={360}
               height={360}
-              className="h-auto w-full max-w-[220px] sm:max-w-xs md:max-w-sm animate-ocean-float drop-shadow-2xl"
+              className="h-auto w-full max-w-[220px] sm:max-w-xs md:max-w-sm animate-delify-float drop-shadow-2xl"
               priority
               sizes="(min-width: 1024px) 30vw, 70vw"
             />
@@ -153,11 +153,11 @@ export default function HomePage() {
       </section>
 
       {/* Service Badges */}
-      <section className="border-b border-white/10 bg-gradient-to-r from-[#f0fbff] via-white to-[#eef5ff] py-6">
+      <section className="border-b border-white/10 bg-gradient-to-r from-[#fdebf6] via-white to-[#fbe6f3] py-6">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-8 px-4">
           {serviceBadges.map(({ title, Icon }) => (
-            <div key={title} className="flex items-center gap-4 rounded-2xl bg-white px-5 py-3 text-sm font-semibold uppercase tracking-wide text-[#0c3071] shadow-[0_12px_40px_rgba(12,48,113,0.08)]">
-              <Icon className="h-6 w-6 text-[#00aee6]" />
+            <div key={title} className="flex items-center gap-4 rounded-2xl bg-white px-5 py-3 text-sm font-semibold uppercase tracking-wide text-[#3a0a4f] shadow-[0_12px_40px_rgba(12,48,113,0.08)]">
+              <Icon className="h-6 w-6 text-[#7a20c0]" />
               <span>{title}</span>
             </div>
           ))}
@@ -170,7 +170,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-4">
           <AnimateOnScroll>
             <div className="mb-12 text-center">
-              <span className="inline-block rounded-full bg-[#f5b700] px-4 py-2 text-sm font-bold uppercase text-white">
+              <span className="inline-block rounded-full bg-[#7a20c0] px-4 py-2 text-sm font-bold uppercase text-white">
                 🔥 Ofertas de la Semana
               </span>
               <h2 className="mt-4 text-5xl font-black text-gray-900">Productos Destacados</h2>
@@ -229,9 +229,9 @@ export default function HomePage() {
       </section>
 
       {/* Promo Banner */}
-      <section className="bg-[#f5b700] py-8">
+      <section className="bg-[#7a20c0] py-8">
         <div className="mx-auto max-w-7xl px-4 text-center">
-          <h2 className="mb-2 text-3xl font-bold text-[#0c2d66]">¡Ofertas especiales esta semana!</h2>
+          <h2 className="mb-2 text-3xl font-bold text-[#3a0a4f]">¡Ofertas especiales esta semana!</h2>
           <p className="text-lg text-[#4a3b00]">Hasta 30% de descuento en productos seleccionados</p>
         </div>
       </section>
@@ -247,13 +247,13 @@ export default function HomePage() {
               <Link
                 key={category.title}
                 href="/search"
-                className="group relative overflow-hidden rounded-lg border border-gray-200 bg-gradient-to-br from-blue-50 to-white p-6 transition hover:shadow-lg"
+                className="group relative overflow-hidden rounded-lg border border-gray-200 bg-gradient-to-br from-pink-50 to-white p-6 transition hover:shadow-lg"
               >
-                <h3 className="mb-2 text-xl font-bold text-gray-900 group-hover:text-[#0099d8]">
+                <h3 className="mb-2 text-xl font-bold text-gray-900 group-hover:text-[#ec0a8e]">
                   {category.title}
                 </h3>
                 <p className="text-sm text-gray-600">{category.description}</p>
-                <p className="mt-4 text-xs font-semibold uppercase text-[#f5b700]">
+                <p className="mt-4 text-xs font-semibold uppercase text-[#7a20c0]">
                   {category.accent}
                 </p>
               </Link>
@@ -263,12 +263,12 @@ export default function HomePage() {
       </section>
 
       {/* Catálogo en Movimiento */}
-      <section className="bg-gradient-to-b from-white to-[#f4fbff] py-16">
+      <section className="bg-gradient-to-b from-white to-[#fff5fb] py-16">
         <div className="mx-auto max-w-7xl px-4">
           <AnimateOnScroll>
             <div className="mb-8 flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
               <div>
-                <p className="text-sm font-semibold uppercase tracking-[0.3em] text-[#00c0ff]">flujo mayorista</p>
+                <p className="text-sm font-semibold uppercase tracking-[0.3em] text-[#7a20c0]">flujo mayorista</p>
                 <h2 className="text-4xl font-black text-gray-900">Catálogo en Movimiento</h2>
                 <p className="mt-2 text-base text-gray-500">Monitor en vivo de los productos que más salen en kioscos, autoservicios y distribuidores regionales.</p>
               </div>
@@ -286,7 +286,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-4">
           <AnimateOnScroll>
             <div className="mb-8 text-center">
-              <p className="text-sm font-semibold uppercase tracking-[0.3em] text-[#00c0ff]">ecosistema ocean</p>
+              <p className="text-sm font-semibold uppercase tracking-[0.3em] text-[#7a20c0]">ecosistema delify</p>
               <h2 className="mt-3 text-4xl font-black text-gray-900">Marcas que confían en nosotros</h2>
               <p className="mt-2 text-base text-gray-500">Integramos catálogos oficiales para garantizar precios directos de fábrica.</p>
             </div>
@@ -308,11 +308,11 @@ export default function HomePage() {
       </section>
 
       {/* Stats & Benefits Section */}
-      <section className="bg-gradient-to-br from-[#e8f7fc] via-[#d4f1f9] to-[#c0ebf7] py-20">
+      <section className="bg-gradient-to-br from-[#fce4f3] via-[#f8cfe8] to-[#f3b8dd] py-20">
         <div className="mx-auto max-w-7xl px-4">
           <AnimateOnScroll>
             <div className="mb-16 text-center">
-              <h2 className="mb-4 text-5xl font-black text-[#0c2d66]">¿Por qué elegir Ocean?</h2>
+              <h2 className="mb-4 text-5xl font-black text-[#3a0a4f]">¿Por qué elegir Delify?</h2>
               <p className="text-xl text-gray-700">
                 Más de 15 años conectando mayoristas con los mejores productos
               </p>
@@ -321,12 +321,12 @@ export default function HomePage() {
           <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
             {whyStats.map((stat, index) => (
               <AnimateOnScroll key={stat.title} delay={0.1 * (index + 1)}>
-                <div className="flex h-full flex-col rounded-2xl border border-[#0099d8]/20 bg-white p-8 text-center shadow-lg transition hover:shadow-xl hover:border-[#0099d8]">
+                <div className="flex h-full flex-col rounded-2xl border border-[#ec0a8e]/20 bg-white p-8 text-center shadow-lg transition hover:shadow-xl hover:border-[#ec0a8e]">
                   <CounterStat
                     value={stat.value}
                     label={stat.title}
                     className="flex flex-col items-center justify-center"
-                    valueClass="text-5xl font-black text-[#0099d8]"
+                    valueClass="text-5xl font-black text-[#ec0a8e]"
                     labelClass="mt-2 text-lg font-semibold uppercase tracking-wide text-gray-900"
                   />
                   <p className="mt-4 text-sm text-gray-600">{stat.description}</p>
@@ -338,7 +338,7 @@ export default function HomePage() {
       </section>
 
       {/* CTA Section */}
-      <section className="bg-[#0099d8] py-16 text-white">
+      <section className="bg-[#ec0a8e] py-16 text-white">
         <AnimateOnScroll>
           <div className="mx-auto max-w-4xl px-4 text-center">
             <h2 className="mb-4 text-4xl font-bold">¿Tenés un kiosco o mayorista?</h2>
@@ -347,7 +347,7 @@ export default function HomePage() {
             </p>
             <Link
               href="/register"
-              className="inline-block rounded-md bg-white px-8 py-3 font-semibold text-[#0099d8] shadow-lg transition hover:bg-gray-100"
+              className="inline-block rounded-md bg-white px-8 py-3 font-semibold text-[#ec0a8e] shadow-lg transition hover:bg-gray-100"
             >
               SOLICITAR CUENTA MAYORISTA
             </Link>

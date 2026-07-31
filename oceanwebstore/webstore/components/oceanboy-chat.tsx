@@ -10,7 +10,7 @@ type ChatMessage = {
 
 const initialAssistantMessage: ChatMessage = {
   role: 'assistant',
-  content: '¡Hola! Soy OceanBoy 🤖. Contame qué buscás y te paso precios mayoristas al toque.'
+  content: '¡Hola! Soy DeliBot 🤖. Contame qué buscás y te paso precios mayoristas al toque.'
 };
 
 const quickReplies = [
@@ -110,14 +110,14 @@ export default function OceanBoyChat() {
   return (
     <>
       {isOpen && (
-        <div className="fixed bottom-24 right-4 z-40 w-80 max-w-[calc(100vw-1.5rem)] rounded-3xl border border-white/40 bg-white/95 p-4 text-sm shadow-[0_20px_80px_rgba(12,45,102,0.3)] backdrop-blur-xl sm:bottom-28 sm:right-6 sm:w-96">
+        <div className="fixed bottom-24 right-4 z-40 w-80 max-w-[calc(100vw-1.5rem)] rounded-3xl border border-white/40 bg-white/95 p-4 text-sm shadow-[0_20px_80px_rgba(236, 10, 142, 0.28)] backdrop-blur-xl sm:bottom-28 sm:right-6 sm:w-96">
           <div className="mb-3 flex items-center justify-between">
             <div className="flex items-center gap-2">
               <div className="relative h-9 w-9">
-                <Image src="/ocean/logo-icon.png" alt="OceanBoy" fill sizes="36px" className="object-contain" />
+                <Image src="/ocean/logo-icon.png" alt="DeliBot" fill sizes="36px" className="object-contain" />
               </div>
               <div>
-                <p className="text-xs font-semibold uppercase text-[#0099d8]">OceanBoy</p>
+                <p className="text-xs font-semibold uppercase text-[#ec0a8e]">DeliBot</p>
                 <p className="text-[11px] text-gray-500">Asistente mayorista</p>
               </div>
             </div>
@@ -132,14 +132,14 @@ export default function OceanBoyChat() {
                 key={`${message.role}-${index}`}
                 className={`rounded-2xl px-3 py-2 ${
                   message.role === 'assistant'
-                    ? 'bg-[#e1f4fb] text-gray-800'
-                    : 'ml-auto bg-[#0099d8] text-white'
+                    ? 'bg-[#fce4f3] text-gray-800'
+                    : 'ml-auto bg-[#ec0a8e] text-white'
                 }`}
               >
                 {message.content}
               </div>
             ))}
-            {isLoading && <p className="text-xs text-gray-400">OceanBoy está escribiendo...</p>}
+            {isLoading && <p className="text-xs text-gray-400">DeliBot está escribiendo...</p>}
             {error && <p className="text-xs text-red-500">{error}</p>}
           </div>
 
@@ -149,7 +149,7 @@ export default function OceanBoyChat() {
                 key={reply}
                 type="button"
                 onClick={() => handleQuickReply(reply)}
-                className="rounded-full border border-[#0099d8]/40 px-3 py-1 text-xs text-[#0099d8] transition hover:border-[#0099d8] hover:bg-[#0099d8]/5"
+                className="rounded-full border border-[#ec0a8e]/40 px-3 py-1 text-xs text-[#ec0a8e] transition hover:border-[#ec0a8e] hover:bg-[#ec0a8e]/5"
               >
                 {reply}
               </button>
@@ -161,14 +161,14 @@ export default function OceanBoyChat() {
               aria-label="Tu mensaje"
               value={input}
               onChange={(event) => setInput(event.target.value)}
-              className="flex-1 rounded-full border border-gray-200 px-3 py-2 text-sm focus:border-[#0099d8] focus:outline-none"
+              className="flex-1 rounded-full border border-gray-200 px-3 py-2 text-sm focus:border-[#ec0a8e] focus:outline-none"
               placeholder="Preguntá por stock, envíos..."
             />
             <button
               type="submit"
               disabled={!canSend}
-              className={`rounded-full bg-[#0099d8] px-3 py-2 text-xs font-semibold uppercase text-white transition ${
-                canSend ? 'hover:bg-[#007fb7]' : 'opacity-60'
+              className={`rounded-full bg-[#ec0a8e] px-3 py-2 text-xs font-semibold uppercase text-white transition ${
+                canSend ? 'hover:bg-[#c00a76]' : 'opacity-60'
               }`}
             >
               Enviar
@@ -180,29 +180,29 @@ export default function OceanBoyChat() {
       <div className="pointer-events-auto fixed bottom-6 right-[6.3rem] z-40 sm:right-[6rem]">
         <button
           onClick={toggleChat}
-          className="relative flex h-16 w-16 items-center justify-center rounded-full bg-gradient-to-br from-[#00b4d8] to-[#0077b6] text-white shadow-[0_15px_35px_rgba(0,119,182,0.35)] cursor-pointer transition-transform duration-300 hover:scale-110"
-          aria-label="Abrir chat OceanBoy"
+          className="relative flex h-16 w-16 items-center justify-center rounded-full bg-gradient-to-br from-[#ff2ea3] to-[#e00081] text-white shadow-[0_10px_30px_rgba(0,0,0,0.30)] ring-4 ring-white cursor-pointer transition-transform duration-300 hover:scale-110"
+          aria-label="Abrir chat DeliBot"
         >
           <span className="pointer-events-none absolute inset-0">
             <span className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">
               <span
-                className="block h-[4.4rem] w-[4.4rem] rounded-full border-[2px] border-[#27c7ff]"
+                className="block h-[4.4rem] w-[4.4rem] rounded-full border-[2px] border-white"
                 style={{ animation: 'oceanboyWave 2.6s ease-out infinite', transformOrigin: 'center' }}
               />
             </span>
             <span className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">
               <span
-                className="block h-[4.8rem] w-[4.8rem] rounded-full border-[1.7px] border-[#8afcf3]/80"
+                className="block h-[4.8rem] w-[4.8rem] rounded-full border-[1.7px] border-white/80"
                 style={{ animation: 'oceanboyWaveAlt 2.9s ease-out infinite', animationDelay: '0.45s', transformOrigin: 'center' }}
               />
             </span>
           </span>
           <span className="absolute inset-0 rounded-full bg-white/20 opacity-0 blur-2xl transition-opacity duration-300" />
           <span className="absolute inset-0 rounded-full border border-white/30" />
-          <span className="absolute inset-0 rounded-full bg-[#006c9d]/18" style={{ animation: 'oceanboyPulse 2.5s ease-in-out infinite' }} />
+          <span className="absolute inset-0 rounded-full bg-white/25" style={{ animation: 'oceanboyPulse 2.5s ease-in-out infinite' }} />
           <span
-            className="absolute -inset-[0.006rem] rounded-full border border-[#9feeff]"
-            style={{ animation: 'oceanboyGlow 2.5s linear infinite', boxShadow: '0 0 3px rgba(105, 229, 255, 0.35)' }}
+            className="absolute -inset-[0.006rem] rounded-full border border-white/70"
+            style={{ animation: 'oceanboyGlow 2.5s linear infinite', boxShadow: "0 0 4px rgba(255,255,255,0.55)" }}
           />
           <RobotIcon />
         </button>

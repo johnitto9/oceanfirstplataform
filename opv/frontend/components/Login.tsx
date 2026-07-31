@@ -38,7 +38,7 @@ const Login: React.FC<LoginProps> = ({ onLoginSuccess }) => {
                 Inicia sesión en tu cuenta
             </h2>
             <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
-                Ocean Payment Validator
+                Delify Payment Validator
             </p>
         </div>
         <form className="mt-8 space-y-6" onSubmit={handleSubmit}>

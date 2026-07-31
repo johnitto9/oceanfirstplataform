@@ -33,7 +33,7 @@ export default function ProductPage({ params }: { params: Promise<{ id: string }
     return (
       <div className="mx-auto max-w-7xl px-4 py-20 text-center">
         <h1 className="text-3xl font-bold text-gray-900">Producto no encontrado</h1>
-        <Link href="/" className="mt-6 inline-block text-[#0099d8] hover:underline">
+        <Link href="/" className="mt-6 inline-block text-[#ec0a8e] hover:underline">
           Volver al inicio
         </Link>
       </div>
@@ -49,7 +49,7 @@ export default function ProductPage({ params }: { params: Promise<{ id: string }
   return (
     <div className="bg-white py-12">
       <div className="mx-auto max-w-7xl px-4">
-        <Link href="/" className="mb-8 inline-flex items-center gap-2 text-sm font-semibold text-gray-600 hover:text-[#0099d8]">
+        <Link href="/" className="mb-8 inline-flex items-center gap-2 text-sm font-semibold text-gray-600 hover:text-[#ec0a8e]">
           <ChevronLeftIcon className="h-4 w-4" />
           Volver al catálogo
         </Link>
@@ -79,7 +79,7 @@ export default function ProductPage({ params }: { params: Promise<{ id: string }
             className="flex flex-col"
           >
             <div className="mb-6">
-              <span className="inline-block rounded-full bg-[#0099d8]/10 px-4 py-1 text-xs font-semibold uppercase tracking-wide text-[#0099d8]">
+              <span className="inline-block rounded-full bg-[#ec0a8e]/10 px-4 py-1 text-xs font-semibold uppercase tracking-wide text-[#ec0a8e]">
                 Mayorista
               </span>
             </div>
@@ -90,7 +90,7 @@ export default function ProductPage({ params }: { params: Promise<{ id: string }
 
             <div className="mb-8">
               <p className="mb-2 text-sm font-semibold uppercase tracking-wide text-gray-500">Precio mayorista</p>
-              <p className="text-5xl font-black text-[#0099d8]">{product.price}</p>
+              <p className="text-5xl font-black text-[#ec0a8e]">{product.price}</p>
               <p className="mt-1 text-sm text-gray-500">Por caja · IVA incluido</p>
             </div>
 
@@ -100,14 +100,14 @@ export default function ProductPage({ params }: { params: Promise<{ id: string }
               <div className="flex items-center gap-4">
                 <button
                   onClick={() => setQuantity(Math.max(1, quantity - 1))}
-                  className="flex h-12 w-12 items-center justify-center border-2 border-gray-300 bg-white text-xl font-bold text-gray-700 transition hover:border-[#0099d8] hover:text-[#0099d8]"
+                  className="flex h-12 w-12 items-center justify-center border-2 border-gray-300 bg-white text-xl font-bold text-gray-700 transition hover:border-[#ec0a8e] hover:text-[#ec0a8e]"
                 >
                   −
                 </button>
                 <span className="w-16 text-center text-2xl font-black text-gray-900">{quantity}</span>
                 <button
                   onClick={() => setQuantity(quantity + 1)}
-                  className="flex h-12 w-12 items-center justify-center border-2 border-gray-300 bg-white text-xl font-bold text-gray-700 transition hover:border-[#0099d8] hover:text-[#0099d8]"
+                  className="flex h-12 w-12 items-center justify-center border-2 border-gray-300 bg-white text-xl font-bold text-gray-700 transition hover:border-[#ec0a8e] hover:text-[#ec0a8e]"
                 >
                   +
                 </button>
@@ -117,7 +117,7 @@ export default function ProductPage({ params }: { params: Promise<{ id: string }
             {/* Add to Cart Button */}
             <button
               onClick={handleAddToCart}
-              className="mb-8 w-full bg-[#0099d8] py-4 text-lg font-bold text-white transition hover:bg-[#0088c7]"
+              className="mb-8 w-full bg-[#ec0a8e] py-4 text-lg font-bold text-white transition hover:bg-[#0088c7]"
             >
               Agregar al Carrito
             </button>
@@ -125,21 +125,21 @@ export default function ProductPage({ params }: { params: Promise<{ id: string }
             {/* Benefits */}
             <div className="space-y-4 border-t border-gray-200 pt-8">
               <div className="flex items-start gap-4">
-                <TruckIcon className="h-6 w-6 shrink-0 text-[#0099d8]" />
+                <TruckIcon className="h-6 w-6 shrink-0 text-[#ec0a8e]" />
                 <div>
                   <p className="font-semibold text-gray-900">Envío rápido</p>
                   <p className="text-sm text-gray-600">Entrega en 48-72hs en AMBA</p>
                 </div>
               </div>
               <div className="flex items-start gap-4">
-                <ShieldCheckIcon className="h-6 w-6 shrink-0 text-[#0099d8]" />
+                <ShieldCheckIcon className="h-6 w-6 shrink-0 text-[#ec0a8e]" />
                 <div>
                   <p className="font-semibold text-gray-900">Garantía de calidad</p>
                   <p className="text-sm text-gray-600">Productos originales y certificados</p>
                 </div>
               </div>
               <div className="flex items-start gap-4">
-                <ClockIcon className="h-6 w-6 shrink-0 text-[#0099d8]" />
+                <ClockIcon className="h-6 w-6 shrink-0 text-[#ec0a8e]" />
                 <div>
                   <p className="font-semibold text-gray-900">Stock permanente</p>
                   <p className="text-sm text-gray-600">Reposición automática semanal</p>

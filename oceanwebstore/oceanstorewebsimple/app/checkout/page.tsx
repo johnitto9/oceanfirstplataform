@@ -53,29 +53,29 @@ export default function CheckoutPage() {
   return (
     <div className="bg-gray-50 py-8">
       <div className="mx-auto max-w-7xl px-4">
-        <Link href="/carrito" className="mb-6 inline-flex items-center gap-2 text-sm font-semibold text-gray-600 hover:text-[#0099d8]">
+        <Link href="/carrito" className="mb-6 inline-flex items-center gap-2 text-sm font-semibold text-gray-600 hover:text-[#ec0a8e]">
           <ChevronLeftIcon className="h-4 w-4" />
           Volver al carrito
         </Link>
 
         {/* Progress Steps */}
         <div className="mb-8 flex items-center justify-center gap-4">
-          <div className={`flex items-center gap-2 ${step === 'info' ? 'text-[#0099d8]' : 'text-gray-400'}`}>
-            <div className={`flex h-8 w-8 items-center justify-center rounded-full ${step === 'info' ? 'bg-[#0099d8] text-white' : 'bg-gray-200'}`}>
+          <div className={`flex items-center gap-2 ${step === 'info' ? 'text-[#ec0a8e]' : 'text-gray-400'}`}>
+            <div className={`flex h-8 w-8 items-center justify-center rounded-full ${step === 'info' ? 'bg-[#ec0a8e] text-white' : 'bg-gray-200'}`}>
               1
             </div>
             <span className="hidden text-sm font-semibold sm:inline">Información</span>
           </div>
           <div className="h-0.5 w-12 bg-gray-300" />
-          <div className={`flex items-center gap-2 ${step === 'shipping' ? 'text-[#0099d8]' : 'text-gray-400'}`}>
-            <div className={`flex h-8 w-8 items-center justify-center rounded-full ${step === 'shipping' ? 'bg-[#0099d8] text-white' : 'bg-gray-200'}`}>
+          <div className={`flex items-center gap-2 ${step === 'shipping' ? 'text-[#ec0a8e]' : 'text-gray-400'}`}>
+            <div className={`flex h-8 w-8 items-center justify-center rounded-full ${step === 'shipping' ? 'bg-[#ec0a8e] text-white' : 'bg-gray-200'}`}>
               2
             </div>
             <span className="hidden text-sm font-semibold sm:inline">Envío</span>
           </div>
           <div className="h-0.5 w-12 bg-gray-300" />
-          <div className={`flex items-center gap-2 ${step === 'payment' ? 'text-[#0099d8]' : 'text-gray-400'}`}>
-            <div className={`flex h-8 w-8 items-center justify-center rounded-full ${step === 'payment' ? 'bg-[#0099d8] text-white' : 'bg-gray-200'}`}>
+          <div className={`flex items-center gap-2 ${step === 'payment' ? 'text-[#ec0a8e]' : 'text-gray-400'}`}>
+            <div className={`flex h-8 w-8 items-center justify-center rounded-full ${step === 'payment' ? 'bg-[#ec0a8e] text-white' : 'bg-gray-200'}`}>
               3
             </div>
             <span className="hidden text-sm font-semibold sm:inline">Pago</span>
@@ -103,7 +103,7 @@ export default function CheckoutPage() {
                       required
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      className="w-full border border-gray-300 p-3 focus:border-[#0099d8] focus:outline-none"
+                      className="w-full border border-gray-300 p-3 focus:border-[#ec0a8e] focus:outline-none"
                       placeholder="tu@email.com"
                     />
                   </div>
@@ -116,7 +116,7 @@ export default function CheckoutPage() {
                         required
                         value={formData.nombre}
                         onChange={(e) => setFormData({ ...formData, nombre: e.target.value })}
-                        className="w-full border border-gray-300 p-3 focus:border-[#0099d8] focus:outline-none"
+                        className="w-full border border-gray-300 p-3 focus:border-[#ec0a8e] focus:outline-none"
                       />
                     </div>
                     <div>
@@ -126,7 +126,7 @@ export default function CheckoutPage() {
                         required
                         value={formData.apellido}
                         onChange={(e) => setFormData({ ...formData, apellido: e.target.value })}
-                        className="w-full border border-gray-300 p-3 focus:border-[#0099d8] focus:outline-none"
+                        className="w-full border border-gray-300 p-3 focus:border-[#ec0a8e] focus:outline-none"
                       />
                     </div>
                   </div>
@@ -138,14 +138,14 @@ export default function CheckoutPage() {
                       required
                       value={formData.telefono}
                       onChange={(e) => setFormData({ ...formData, telefono: e.target.value })}
-                      className="w-full border border-gray-300 p-3 focus:border-[#0099d8] focus:outline-none"
+                      className="w-full border border-gray-300 p-3 focus:border-[#ec0a8e] focus:outline-none"
                       placeholder="+54 11 1234-5678"
                     />
                   </div>
 
                   <button
                     type="submit"
-                    className="w-full bg-[#0099d8] py-4 text-lg font-bold text-white transition hover:bg-[#0088c7]"
+                    className="w-full bg-[#ec0a8e] py-4 text-lg font-bold text-white transition hover:bg-[#0088c7]"
                   >
                     Continuar al Envío
                   </button>
@@ -163,7 +163,7 @@ export default function CheckoutPage() {
                       required
                       value={formData.direccion}
                       onChange={(e) => setFormData({ ...formData, direccion: e.target.value })}
-                      className="w-full border border-gray-300 p-3 focus:border-[#0099d8] focus:outline-none"
+                      className="w-full border border-gray-300 p-3 focus:border-[#ec0a8e] focus:outline-none"
                       placeholder="Calle y número"
                     />
                   </div>
@@ -176,7 +176,7 @@ export default function CheckoutPage() {
                         required
                         value={formData.ciudad}
                         onChange={(e) => setFormData({ ...formData, ciudad: e.target.value })}
-                        className="w-full border border-gray-300 p-3 focus:border-[#0099d8] focus:outline-none"
+                        className="w-full border border-gray-300 p-3 focus:border-[#ec0a8e] focus:outline-none"
                       />
                     </div>
                     <div>
@@ -186,7 +186,7 @@ export default function CheckoutPage() {
                         required
                         value={formData.provincia}
                         onChange={(e) => setFormData({ ...formData, provincia: e.target.value })}
-                        className="w-full border border-gray-300 p-3 focus:border-[#0099d8] focus:outline-none"
+                        className="w-full border border-gray-300 p-3 focus:border-[#ec0a8e] focus:outline-none"
                       />
                     </div>
                   </div>
@@ -198,7 +198,7 @@ export default function CheckoutPage() {
                       required
                       value={formData.codigoPostal}
                       onChange={(e) => setFormData({ ...formData, codigoPostal: e.target.value })}
-                      className="w-full border border-gray-300 p-3 focus:border-[#0099d8] focus:outline-none"
+                      className="w-full border border-gray-300 p-3 focus:border-[#ec0a8e] focus:outline-none"
                     />
                   </div>
 
@@ -212,7 +212,7 @@ export default function CheckoutPage() {
                     </button>
                     <button
                       type="submit"
-                      className="w-2/3 bg-[#0099d8] py-4 text-lg font-bold text-white transition hover:bg-[#0088c7]"
+                      className="w-2/3 bg-[#ec0a8e] py-4 text-lg font-bold text-white transition hover:bg-[#0088c7]"
                     >
                       Continuar al Pago
                     </button>
@@ -285,7 +285,7 @@ export default function CheckoutPage() {
                     <div className="flex-1">
                       <p className="text-sm font-semibold text-gray-900">{item.title}</p>
                       <p className="text-xs text-gray-500">Cantidad: {item.quantity}</p>
-                      <p className="text-sm font-bold text-[#0099d8]">{item.price}</p>
+                      <p className="text-sm font-bold text-[#ec0a8e]">{item.price}</p>
                     </div>
                   </div>
                 ))}
@@ -302,7 +302,7 @@ export default function CheckoutPage() {
                 </div>
                 <div className="flex justify-between border-t border-gray-200 pt-3">
                   <span className="text-lg font-bold text-gray-900">Total</span>
-                  <span className="text-2xl font-black text-[#0099d8]">${totalPrice.toFixed(2)}</span>
+                  <span className="text-2xl font-black text-[#ec0a8e]">${totalPrice.toFixed(2)}</span>
                 </div>
               </div>
             </div>

@@ -166,8 +166,8 @@ const OPVHeader: React.FC<OPVHeaderProps> = ({ currentView, onViewChange }) => {
     <header className="mb-8 border-b border-gray-200 dark:border-gray-700">
       <div className="flex justify-between items-center mb-4">
         <div>
-          <h1 className="text-3xl md:text-4xl font-bold text-[#0099d8] dark:text-[#0099d8]" style={{ fontFamily: "'Inter', 'Segoe UI', -apple-system, sans-serif" }}>
-            Validador de Pagos Ocean
+          <h1 className="text-3xl md:text-4xl font-bold text-[#ec0a8e] dark:text-[#ec0a8e]" style={{ fontFamily: "'Inter', 'Segoe UI', -apple-system, sans-serif" }}>
+            Validador de Pagos Delify
           </h1>
           <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
             Sistema de validación y conciliación de pagos
@@ -189,7 +189,7 @@ const OPVHeader: React.FC<OPVHeaderProps> = ({ currentView, onViewChange }) => {
           onClick={() => onViewChange('validate')}
           className={`relative px-6 py-3 font-semibold transition-all cursor-pointer ${
             currentView === 'validate'
-              ? 'text-[#0099d8] dark:text-[#0099d8]'
+              ? 'text-[#ec0a8e] dark:text-[#ec0a8e]'
               : 'text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-200'
           }`}
         >
@@ -198,14 +198,14 @@ const OPVHeader: React.FC<OPVHeaderProps> = ({ currentView, onViewChange }) => {
             Validar
           </span>
           {currentView === 'validate' && (
-            <span className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#0099d8]"></span>
+            <span className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#ec0a8e]"></span>
           )}
         </button>
         <button
           onClick={() => onViewChange('search')}
           className={`relative px-6 py-3 font-semibold transition-all cursor-pointer ${
             currentView === 'search'
-              ? 'text-[#0099d8] dark:text-[#0099d8]'
+              ? 'text-[#ec0a8e] dark:text-[#ec0a8e]'
               : 'text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-200'
           }`}
         >
@@ -214,7 +214,7 @@ const OPVHeader: React.FC<OPVHeaderProps> = ({ currentView, onViewChange }) => {
             Buscar
           </span>
           {currentView === 'search' && (
-            <span className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#0099d8]"></span>
+            <span className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#ec0a8e]"></span>
           )}
         </button>
       </nav>
@@ -245,7 +245,7 @@ const TruncatedCell: React.FC<TruncatedCellProps> = ({ text, maxLength = 20 }) =
 
   return (
     <span
-      className="cursor-pointer hover:text-[#0099d8]"
+      className="cursor-pointer hover:text-[#ec0a8e]"
       onClick={handleClick}
       title={isExpanded ? "Click para contraer" : "Click para expandir"}
     >
@@ -347,7 +347,7 @@ const FileUpload: React.FC<FileUploadProps> = ({
       <label
         htmlFor={id}
         className={`relative flex flex-col items-center justify-center w-full h-40 border-2 border-dashed rounded-lg cursor-pointer transition-colors duration-200
-          ${isDragging ? 'border-[#0099d8] bg-[#0099d8]/20' : 'border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 hover:bg-gray-100 dark:hover:bg-gray-800'}`}
+          ${isDragging ? 'border-[#ec0a8e] bg-[#ec0a8e]/20' : 'border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 hover:bg-gray-100 dark:hover:bg-gray-800'}`}
         onDragEnter={handleDragEnter}
         onDragLeave={handleDragLeave}
         onDragOver={handleDragOver}
@@ -483,7 +483,7 @@ const VoucherFileUpload: React.FC<VoucherFileUploadProps> = ({
       <label
         htmlFor={id}
         className={`relative flex flex-col items-center justify-center w-full h-40 border-2 border-dashed rounded-lg cursor-pointer transition-colors duration-200
-          ${isDragging ? 'border-[#0099d8] bg-[#0099d8]/20' : 'border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 hover:bg-gray-100 dark:hover:bg-gray-800'}`}
+          ${isDragging ? 'border-[#ec0a8e] bg-[#ec0a8e]/20' : 'border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 hover:bg-gray-100 dark:hover:bg-gray-800'}`}
         onDragEnter={handleDragEnter}
         onDragLeave={handleDragLeave}
         onDragOver={handleDragOver}
@@ -519,7 +519,7 @@ const VoucherFileUpload: React.FC<VoucherFileUploadProps> = ({
                   <span className="text-xs text-gray-400 dark:text-gray-500 pl-2 mr-2">{Math.round(voucher.file.size / 1024)} KB</span>
                   <button
                     onClick={(e) => { e.preventDefault(); handleEditClick(index); }}
-                    className="text-[#0099d8] hover:text-[#006699] p-1 transition-colors"
+                    className="text-[#ec0a8e] hover:text-[#006699] p-1 transition-colors"
                     title="Agregar nombre del cliente"
                   >
                     <EditIcon className="w-4 h-4" />
@@ -533,7 +533,7 @@ const VoucherFileUpload: React.FC<VoucherFileUploadProps> = ({
                   </button>
                 </div>
                 {voucher.clientName && editingIndex !== index && (
-                  <div className="mt-1 ml-7 text-xs text-[#0099d8] dark:text-[#0099d8]">
+                  <div className="mt-1 ml-7 text-xs text-[#ec0a8e] dark:text-[#ec0a8e]">
                     Cliente: {voucher.clientName}
                   </div>
                 )}
@@ -544,12 +544,12 @@ const VoucherFileUpload: React.FC<VoucherFileUploadProps> = ({
                       value={editValue}
                       onChange={(e) => setEditValue(e.target.value)}
                       placeholder="Nombre del cliente"
-                      className="flex-grow px-2 py-1 text-xs border border-gray-300 dark:border-gray-600 rounded bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100 focus:outline-none focus:ring-1 focus:ring-[#0099d8]"
+                      className="flex-grow px-2 py-1 text-xs border border-gray-300 dark:border-gray-600 rounded bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100 focus:outline-none focus:ring-1 focus:ring-[#ec0a8e]"
                       autoFocus
                     />
                     <button
                       onClick={() => handleSaveMetadata(index)}
-                      className="px-2 py-1 text-xs bg-[#0099d8] text-white rounded hover:bg-[#006699] transition-colors"
+                      className="px-2 py-1 text-xs bg-[#ec0a8e] text-white rounded hover:bg-[#006699] transition-colors"
                     >
                       OK
                     </button>
@@ -591,7 +591,7 @@ const getStatusColor = (status: string) => {
 const StatCard: React.FC<{ title: string; value: string | number; }> = ({ title, value }) => (
     <div className="bg-white dark:bg-gray-800/50 p-4 rounded-lg shadow border border-gray-200 dark:border-gray-700">
         <h3 className="text-sm font-medium text-gray-500 dark:text-gray-400 truncate">{title}</h3>
-        <p className="mt-1 text-2xl font-semibold text-[#006699] dark:text-[#0099d8]">{value}</p>
+        <p className="mt-1 text-2xl font-semibold text-[#006699] dark:text-[#ec0a8e]">{value}</p>
     </div>
 );
 
@@ -790,14 +790,14 @@ const ResultDisplay: React.FC<ResultDisplayProps> = ({ report, onReset }) => {
     <div className="space-y-8" ref={reportRef}>
         <div className="flex justify-between items-start">
             <div>
-              <h2 className="text-3xl font-bold text-[#006699] dark:text-[#0099d8]">Resultados de Validación</h2>
+              <h2 className="text-3xl font-bold text-[#006699] dark:text-[#ec0a8e]">Resultados de Validación</h2>
               <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">Sesión: {report.detalle_operaciones[0]?.session_id}</p>
             </div>
             <div className="flex space-x-2">
                  <button
                     id="download-button"
                     onClick={handleDownloadPdf}
-                    className="bg-[#0099d8] hover:bg-[#006699] text-white font-bold py-2 px-4 rounded-lg transition-colors inline-flex items-center"
+                    className="bg-[#ec0a8e] hover:bg-[#006699] text-white font-bold py-2 px-4 rounded-lg transition-colors inline-flex items-center"
                 >
                     Descargar PDF
                 </button>
@@ -819,7 +819,7 @@ const ResultDisplay: React.FC<ResultDisplayProps> = ({ report, onReset }) => {
         </div>
 
         <div>
-            <h3 className="text-xl font-semibold mb-4 text-[#006699] dark:text-[#0099d8]">Detalle de Operaciones</h3>
+            <h3 className="text-xl font-semibold mb-4 text-[#006699] dark:text-[#ec0a8e]">Detalle de Operaciones</h3>
             <div className="overflow-x-auto bg-white dark:bg-gray-800/50 rounded-lg shadow border border-gray-200 dark:border-gray-700">
                 <table className="min-w-full divide-y divide-gray-200 dark:divide-gray-700">
                     <thead className="bg-gray-50 dark:bg-gray-700">
@@ -841,7 +841,7 @@ const ResultDisplay: React.FC<ResultDisplayProps> = ({ report, onReset }) => {
                             return (
                                 <React.Fragment key={groupKey}>
                                     <tr className="bg-gray-100 dark:bg-gray-700/50">
-                                        <td colSpan={6} className="px-6 py-3 text-sm font-bold text-[#006699] dark:text-[#0099d8]">
+                                        <td colSpan={6} className="px-6 py-3 text-sm font-bold text-[#006699] dark:text-[#ec0a8e]">
                                             Cliente: {clientName} <span className="text-gray-500 dark:text-gray-400 font-normal ml-2">{clientAccount}</span>
                                         </td>
                                     </tr>
@@ -940,7 +940,7 @@ const OperationResultTable: React.FC<OperationResultTableProps> = ({ operations,
               key={op.id_opv || `op-${index}`}
               onClick={() => onRowClick(op)}
               className={`cursor-pointer hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors ${
-                selectedOpId === op.id_opv ? 'bg-[#0099d8]/10 dark:bg-[#0099d8]/20' : ''
+                selectedOpId === op.id_opv ? 'bg-[#ec0a8e]/10 dark:bg-[#ec0a8e]/20' : ''
               }`}
             >
               <td className="px-4 py-3 whitespace-nowrap text-sm font-mono text-gray-900 dark:text-gray-200">{op.id_opv}</td>
@@ -990,7 +990,7 @@ const StatementViewer: React.FC<StatementViewerProps> = ({ fileUrl, isLoading, m
 
   return (
     <div className="bg-white dark:bg-gray-800/50 rounded-lg shadow border border-gray-200 dark:border-gray-700 p-6">
-      <h2 className="text-2xl font-semibold mb-4 text-[#0099d8]">Extracto Bancario</h2>
+      <h2 className="text-2xl font-semibold mb-4 text-[#ec0a8e]">Extracto Bancario</h2>
 
       {operation && (
         <div className="mb-4 p-4 bg-gray-50 dark:bg-gray-900/50 rounded-lg space-y-2">
@@ -1010,7 +1010,7 @@ const StatementViewer: React.FC<StatementViewerProps> = ({ fileUrl, isLoading, m
 
       {isLoading && (
         <div className="flex justify-center items-center py-12">
-          <SpinnerIcon className="animate-spin h-8 w-8 text-[#0099d8]" />
+          <SpinnerIcon className="animate-spin h-8 w-8 text-[#ec0a8e]" />
         </div>
       )}
 
@@ -1149,12 +1149,12 @@ const SearchView: React.FC = () => {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Buscar por ID, cliente, sesión..."
-            className="flex-grow w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#0099d8] bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100"
+            className="flex-grow w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#ec0a8e] bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100"
           />
           <button
             type="submit"
             disabled={isLoading}
-            className="bg-[#0099d8] hover:bg-[#006699] text-white font-bold py-2 px-4 rounded-lg transition-colors flex items-center justify-center disabled:bg-gray-400 min-w-[100px]"
+            className="bg-[#ec0a8e] hover:bg-[#006699] text-white font-bold py-2 px-4 rounded-lg transition-colors flex items-center justify-center disabled:bg-gray-400 min-w-[100px]"
           >
             {isLoading ? <SpinnerIcon className="animate-spin h-5 w-5" /> : 'Buscar'}
           </button>
@@ -1165,10 +1165,10 @@ const SearchView: React.FC = () => {
         {/* Search Results */}
         {query.trim() && (
           <div>
-            <h2 className="text-2xl font-semibold mb-4 text-[#0099d8]">Resultados</h2>
+            <h2 className="text-2xl font-semibold mb-4 text-[#ec0a8e]">Resultados</h2>
             {isLoading ? (
               <div className="flex justify-center py-8">
-                <SpinnerIcon className="animate-spin h-8 w-8 text-[#0099d8]" />
+                <SpinnerIcon className="animate-spin h-8 w-8 text-[#ec0a8e]" />
               </div>
             ) : (
               <OperationResultTable
@@ -1182,10 +1182,10 @@ const SearchView: React.FC = () => {
 
         {/* Recent Sessions */}
         <div className="space-y-6">
-          <h2 className="text-2xl font-semibold text-[#0099d8]">Sesiones Recientes</h2>
+          <h2 className="text-2xl font-semibold text-[#ec0a8e]">Sesiones Recientes</h2>
           {isLoading && recentSessions.length === 0 ? (
             <div className="flex justify-center py-8">
-              <SpinnerIcon className="animate-spin h-8 w-8 text-[#0099d8]" />
+              <SpinnerIcon className="animate-spin h-8 w-8 text-[#ec0a8e]" />
             </div>
           ) : null}
           {!isLoading && recentSessions.length === 0 ? (
@@ -1198,7 +1198,7 @@ const SearchView: React.FC = () => {
               key={session.sessionId}
               className="bg-white dark:bg-gray-800/50 p-4 rounded-lg shadow border border-gray-200 dark:border-gray-700 overflow-hidden"
             >
-              <summary className="cursor-pointer font-semibold text-[#0099d8] flex justify-between items-center">
+              <summary className="cursor-pointer font-semibold text-[#ec0a8e] flex justify-between items-center">
                 <span>Sesión {session.sessionId}</span>
                 <div className="flex items-center gap-3">
                   <span className="text-sm font-normal text-gray-500 dark:text-gray-400">
@@ -1356,7 +1356,7 @@ const ValidateView: React.FC<ValidateViewProps> = ({ onValidationComplete }) => 
           <button
             onClick={handleValidate}
             disabled={isLoading || vouchers.length === 0 || bankStatements.length === 0 || debtReport.length === 0}
-            className="w-full bg-[#0099d8] hover:bg-[#006699] text-white font-bold py-3 px-4 rounded-lg transition-colors flex items-center justify-center shadow-lg disabled:bg-gray-400 disabled:cursor-not-allowed"
+            className="w-full bg-[#ec0a8e] hover:bg-[#006699] text-white font-bold py-3 px-4 rounded-lg transition-colors flex items-center justify-center shadow-lg disabled:bg-gray-400 disabled:cursor-not-allowed"
           >
             {isLoading ? (
               <>

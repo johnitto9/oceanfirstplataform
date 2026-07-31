@@ -1,4 +1,4 @@
-# OPV - Ocean Payment Validator v2.0
+# OPV - Delify Payment Validator v2.0
 
 ## 🎉 Proyecto Completado
 
@@ -283,7 +283,7 @@ Los errores de `vite/client` son warnings menores que no afectan la ejecución. 
 
 ## 👥 Contacto y Soporte
 
-**Proyecto:** Ocean Payment Validator (OPV)
+**Proyecto:** Delify Payment Validator (OPV)
 **Versión:** 2.0
 **Fecha:** 26 de Noviembre de 2025
 

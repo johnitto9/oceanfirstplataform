@@ -1,8 +1,8 @@
-# 🌊 Ocean Platform - Sistema Unificado
+# 🍬 Delify Platform - Sistema Unificado
 
 Sistema completo que integra:
-- **Ocean WebStore**: E-commerce moderno con Next.js 15
-- **OPV**: Ocean Payment Validator con IA (Gemini 2.5 Pro)
+- **Delify WebStore**: E-commerce moderno con Next.js 15
+- **OPV**: Delify Payment Validator con IA (Gemini 2.5 Pro)
 - **Dashboard Administrativo**: Panel de gestión con múltiples módulos
 
 ---
@@ -20,7 +20,7 @@ start_oceanplatform.bat
 
 **Esto iniciará:**
 - ✅ Backend OPV → `http://localhost:4000`
-- ✅ Ocean WebStore → `http://localhost:3000`
+- ✅ Delify WebStore → `http://localhost:3000`
 - ✅ Usuarios admin creados automáticamente
 
 ### Acceder al sistema:
@@ -92,7 +92,7 @@ oceanfirstplataform/
 
 Al ingresar como **equipo** verás:
 
-- ✅ **OPV** - Ocean Payment Validator (ACTIVO)
+- ✅ **OPV** - Delify Payment Validator (ACTIVO)
 - 🔒 **Métricas** - Analytics de ventas (En desarrollo)
 - 🔒 **SEO** - Optimización y keywords (En desarrollo)
 - 🔒 **Analytics** - Comportamiento de usuarios (En desarrollo)
@@ -106,7 +106,7 @@ Los módulos bloqueados muestran "EN DESARROLLO" y no son clickeables.
 ## 🔧 Funcionalidades del Sistema
 
 ### 1. WebStore Público
-- Catálogo de productos Ocean
+- Catálogo de productos Delify
 - Carrito de compras
 - Búsqueda avanzada
 - Integración con Shopify (opcional)
@@ -115,7 +115,7 @@ Los módulos bloqueados muestran "EN DESARROLLO" y no son clickeables.
 - **Clientes:** OAuth con Google (próximamente)
 - **Equipo:** Login con credenciales admin
 
-### 3. OPV (Ocean Payment Validator)
+### 3. OPV (Delify Payment Validator)
 - ✅ Validación automática de pagos con IA
 - ✅ Análisis de comprobantes, extractos y deuda
 - ✅ Conciliación bancaria inteligente
@@ -133,7 +133,7 @@ Los módulos bloqueados muestran "EN DESARROLLO" y no son clickeables.
 
 ## 🛠️ Tecnologías
 
-### Frontend (Ocean WebStore)
+### Frontend (Delify WebStore)
 - **Next.js 15.3.0** con Turbopack
 - **React 19**
 - **Tailwind CSS 4.0**
@@ -225,5 +225,5 @@ Para problemas o consultas:
 
 ---
 
-**Ocean Mayoristas** | Sistema Unificado v2.0
+**Delify** | Sistema Unificado v2.0
 **Powered by Next.js 15 + Gemini 2.5 Pro**

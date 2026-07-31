@@ -1,8 +1,8 @@
-# Ocean Golosinas – Build & Integration Guide
+# Delify – Build & Integration Guide
 
 ## 1. Contexto general
 
-- **Proyecto:** Sitio de Ocean Golosinas (mayorista autorizado en Bahía Blanca) sobre la base de `nextjs-commerce`.
+- **Proyecto:** Sitio de Delify (mayorista autorizado en Bahía Blanca) sobre la base de `nextjs-commerce`.
 - **Stack:** Next.js 15 (App Router), React 19, TypeScript, TailwindCSS, Framer Motion, pnpm.
 - **Objetivo:** Combinar catálogo animado con un asistente OceanBoy que guía a kioscos/autoservicios, manteniendo tono argentino profesional y reglas estrictas.
 
