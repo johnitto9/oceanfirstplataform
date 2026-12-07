@@ -20,9 +20,9 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'Ocean',
     url: '/',
-    images: [{ url: '/og-ocean.png', width: 1731, height: 909, alt: 'Ocean · Tu mayorista de golosinas en Bahía Blanca', type: 'image/png' }]
+    images: [{ url: '/og-ocean.jpg', width: 1731, height: 909, alt: 'Ocean · Tu mayorista de golosinas en Bahía Blanca', type: 'image/jpeg' }]
   },
-  twitter: { card: 'summary_large_image', images: ['/og-ocean.png'] }
+  twitter: { card: 'summary_large_image', images: ['/og-ocean.jpg'] }
 };
 
 export const viewport: Viewport = { themeColor: '#0071ce' };
