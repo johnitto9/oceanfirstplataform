@@ -16,3 +16,4 @@ uploads/
 secrets/*
 !secrets/README.md
 !secrets/*.example
+.vercel

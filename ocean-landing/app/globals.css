@@ -1,0 +1,73 @@
+@import 'tailwindcss';
+
+@theme {
+  /* Paleta original de Ocean (pre-rebrand) */
+  --color-ink: #04264b;
+  --color-blue: #0071ce;
+  --color-blue-deep: #005aa6;
+  --color-cyan: #00aee6;
+  --color-sky: #e8f4fd;
+  --color-sun: #f5b700;
+  --color-sun-soft: #fff4cc;
+  --color-cream: #f8fbff;
+  --color-hot: #e4002b;
+  --font-display: var(--font-bricolage), ui-sans-serif, system-ui;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui;
+  --animate-marquee: marquee 45s linear infinite;
+  --animate-spin-slow: spin 70s linear infinite;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+html { scroll-behavior: smooth; }
+body {
+  overflow-x: clip;
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--color-sun); color: var(--color-ink); }
+
+.grain::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.07;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.foil {
+  background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,.35) 45%, transparent 60%);
+  background-size: 250% 100%;
+  animation: foil 5s ease-in-out infinite;
+}
+@keyframes foil {
+  0%, 100% { background-position: 120% 0; }
+  50% { background-position: -20% 0; }
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* Tipografía de páginas legales */
+.legal { color: color-mix(in srgb, var(--color-ink) 85%, transparent); line-height: 1.75; }
+.legal h2 { font-family: var(--font-display); font-weight: 800; font-size: 1.5rem; letter-spacing: -0.01em; color: var(--color-ink); margin: 2.5rem 0 0.75rem; }
+.legal h2:first-child { margin-top: 0; }
+.legal h3 { font-weight: 700; color: var(--color-ink); margin: 1.5rem 0 0.5rem; }
+.legal p, .legal ul, .legal ol { margin: 0.75rem 0; }
+.legal ul { list-style: disc; padding-left: 1.25rem; }
+.legal ol { list-style: decimal; padding-left: 1.25rem; }
+.legal li { margin: 0.3rem 0; }
+.legal a:not(.btn) { color: var(--color-blue); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.legal strong { color: var(--color-ink); }
+.legal .callout { background: var(--color-sky); border-left: 4px solid var(--color-blue); border-radius: 0.75rem; padding: 1rem 1.25rem; }
